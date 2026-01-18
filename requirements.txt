@@ -1,0 +1,21 @@
+# Core AI Framework (from your working AI job agent)
+crewai
+crewai-tools
+
+# LLM Providers
+openai
+langchain
+langchain-openai
+
+# Web Search & API
+requests
+python-dotenv
+beautifulsoup4
+lxml
+
+# Frontend
+streamlit
+
+# Utilities
+pydantic
+tiktoken
