@@ -22,16 +22,16 @@ Features
 
 Project Structure:
 ai-travel-planner/
-├── app.py                    # Main Streamlit application
-├── crew.py                   # CrewAI orchestration
-├── agents.py                 # AI agent definitions
-├── tasks.py                  # Task definitions for agents
-├── tools.py                  # Custom tools for web search
-├── requirements.txt          # Python dependencies
-├── .env                      # Environment variables (API keys)
-├── .gitignore               # Git ignore file
-├── README.md                # This documentation
-└── test_crew.py             # Testing script
+app.py                    # Main Streamlit application
+crew.py                   # CrewAI orchestration
+agents.py                 # AI agent definitions
+tasks.py                  # Task definitions for agents
+tools.py                  # Custom tools for web search
+requirements.txt          # Python dependencies
+.env                      # Environment variables (API keys)
+.gitignore               # Git ignore file
+README.md                # This documentation
+test_crew.py             # Testing script
 
 Setup Instructions:
 1. Prerequisites
